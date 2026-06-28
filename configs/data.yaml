@@ -1,0 +1,38 @@
+# MarketCLIP data pipeline configuration
+source: polymarket
+
+fetch:
+  # Which markets to pull
+  closed: null            # null = both; true = resolved only; false = active only
+  limit: 500              # number of markets to pull
+  order: volume           # gamma order field
+  ascending: false
+  min_volume: 5000        # skip illiquid markets (USD)
+  # Price-history window per outcome token
+  interval: max           # one of: 1h, 6h, 1d, 1w, 1m, max
+  fidelity: 60            # candle width in minutes
+
+cache:
+  dir: data/cache         # raw API responses (parquet/jsonl)
+  refresh: false          # if true, ignore cache and re-fetch
+
+series:
+  length: 128             # fixed number of timesteps after resampling
+  channels:               # engineered per-timestep features
+    - price
+    - log_return
+    - rolling_vol
+    - dt_norm
+  rolling_vol_window: 8
+
+text:
+  fields:                 # semantic fields concatenated into the text view
+    - question
+    - description
+    - category
+    - tags
+  max_chars: 2000
+
+output:
+  dir: data/processed
+  shard_size: 1000

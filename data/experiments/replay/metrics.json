@@ -1,0 +1,559 @@
+{
+  "config": {
+    "n_markets": 200,
+    "n_events": 7
+  },
+  "timeseries": {
+    "viol_before_mean": 0.04509226684483575,
+    "viol_after_mean": 4.66653171131492e-14,
+    "per_event": [
+      {
+        "n_steps": 30,
+        "event_id": "903193",
+        "viol_before_mean": 0.026380679717346638,
+        "viol_after_mean": 1.3391510123028639e-13,
+        "viol_before_final": 0.00899999999999923,
+        "distortion_mean": 0.008645061949909542
+      },
+      {
+        "n_steps": 30,
+        "event_id": "12815",
+        "viol_before_mean": 0.03597873321108077,
+        "viol_after_mean": 2.1397698427942182e-14,
+        "viol_before_final": 0.020000000000000018,
+        "distortion_mean": 0.006568787932229399
+      },
+      {
+        "n_steps": 30,
+        "event_id": "11439",
+        "viol_before_mean": 0.02448683114544478,
+        "viol_after_mean": 1.0010510938703495e-14,
+        "viol_before_final": 0.010999999999999677,
+        "distortion_mean": 0.0044706632618941545
+      },
+      {
+        "n_steps": 30,
+        "event_id": "12585",
+        "viol_before_mean": 0.17461839957831812,
+        "viol_after_mean": 3.0161058835650087e-15,
+        "viol_before_final": 0.13700000000000034,
+        "distortion_mean": 0.03188081213493928
+      },
+      {
+        "n_steps": 30,
+        "event_id": "12483",
+        "viol_before_mean": 0.01844251418161707,
+        "viol_after_mean": 2.0342986554548284e-14,
+        "viol_before_final": 0.0035000000000000586,
+        "distortion_mean": 0.004160144098313317
+      },
+      {
+        "n_steps": 30,
+        "event_id": "23656",
+        "viol_before_mean": 0.01605078578366204,
+        "viol_after_mean": 9.644137340577192e-15,
+        "viol_before_final": 0.03249935762080347,
+        "distortion_mean": 0.002930459149812081
+      },
+      {
+        "n_steps": 30,
+        "event_id": "903216",
+        "viol_before_mean": 0.01968792429638081,
+        "viol_after_mean": 1.2833067941642185e-13,
+        "viol_before_final": 0.007999999999999341,
+        "distortion_mean": 0.0049282002871508844
+      }
+    ]
+  },
+  "calibration": {
+    "frac_0.25": {
+      "fraction": 0.25,
+      "n_predictions": 200,
+      "n_events": 8,
+      "raw": {
+        "brier": 0.032018655471852585,
+        "calibration": {
+          "bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.1,
+              "count": 179,
+              "mean_pred": 0.01721995626617171,
+              "frac_pos": 0.01675977653631285
+            },
+            {
+              "lo": 0.1,
+              "hi": 0.2,
+              "count": 11,
+              "mean_pred": 0.13504532933058994,
+              "frac_pos": 0.09090909090909091
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.30000000000000004,
+              "count": 4,
+              "mean_pred": 0.2281253833963121,
+              "frac_pos": 0.25
+            },
+            {
+              "lo": 0.30000000000000004,
+              "hi": 0.4,
+              "count": 4,
+              "mean_pred": 0.34940640227095576,
+              "frac_pos": 0.5
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.5,
+              "count": 0,
+              "mean_pred": null,
+              "frac_pos": null
+            },
+            {
+              "lo": 0.5,
+              "hi": 0.6000000000000001,
+              "count": 2,
+              "mean_pred": 0.537500086804551,
+              "frac_pos": 0.5
+            },
+            {
+              "lo": 0.6000000000000001,
+              "hi": 0.7000000000000001,
+              "count": 0,
+              "mean_pred": null,
+              "frac_pos": null
+            },
+            {
+              "lo": 0.7000000000000001,
+              "hi": 0.8,
+              "count": 0,
+              "mean_pred": null,
+              "frac_pos": null
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.9,
+              "count": 0,
+              "mean_pred": null,
+              "frac_pos": null
+            },
+            {
+              "lo": 0.9,
+              "hi": 1.0,
+              "count": 0,
+              "mean_pred": null,
+              "frac_pos": null
+            }
+          ],
+          "ece": 0.006663719126106281,
+          "n": 200
+        }
+      },
+      "reconciled": {
+        "brier": 0.03200611069161775,
+        "calibration": {
+          "bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.1,
+              "count": 179,
+              "mean_pred": 0.01759660911225041,
+              "frac_pos": 0.01675977653631285
+            },
+            {
+              "lo": 0.1,
+              "hi": 0.2,
+              "count": 12,
+              "mean_pred": 0.14031126245926198,
+              "frac_pos": 0.16666666666666666
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.30000000000000004,
+              "count": 3,
+              "mean_pred": 0.23197104040132444,
+              "frac_pos": 0.0
+            },
+            {
+              "lo": 0.30000000000000004,
+              "hi": 0.4,
+              "count": 4,
+              "mean_pred": 0.34898549896323866,
+              "frac_pos": 0.5
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.5,
+              "count": 0,
+              "mean_pred": null,
+              "frac_pos": null
+            },
+            {
+              "lo": 0.5,
+              "hi": 0.6000000000000001,
+              "count": 2,
+              "mean_pred": 0.537308351169387,
+              "frac_pos": 0.5
+            },
+            {
+              "lo": 0.6000000000000001,
+              "hi": 0.7000000000000001,
+              "count": 0,
+              "mean_pred": null,
+              "frac_pos": null
+            },
+            {
+              "lo": 0.7000000000000001,
+              "hi": 0.8,
+              "count": 0,
+              "mean_pred": null,
+              "frac_pos": null
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.9,
+              "count": 0,
+              "mean_pred": null,
+              "frac_pos": null
+            },
+            {
+              "lo": 0.9,
+              "hi": 1.0,
+              "count": 0,
+              "mean_pred": null,
+              "frac_pos": null
+            }
+          ],
+          "ece": 0.009203228546357363,
+          "n": 200
+        }
+      }
+    },
+    "frac_0.5": {
+      "fraction": 0.5,
+      "n_predictions": 200,
+      "n_events": 8,
+      "raw": {
+        "brier": 0.02944158732310549,
+        "calibration": {
+          "bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.1,
+              "count": 176,
+              "mean_pred": 0.015501400775894403,
+              "frac_pos": 0.017045454545454544
+            },
+            {
+              "lo": 0.1,
+              "hi": 0.2,
+              "count": 15,
+              "mean_pred": 0.1266166275110679,
+              "frac_pos": 0.06666666666666667
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.30000000000000004,
+              "count": 3,
+              "mean_pred": 0.2333332561630146,
+              "frac_pos": 0.3333333333333333
+            },
+            {
+              "lo": 0.30000000000000004,
+              "hi": 0.4,
+              "count": 2,
+              "mean_pred": 0.34500011573940115,
+              "frac_pos": 0.5
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.5,
+              "count": 1,
+              "mean_pred": 0.4749936342592592,
+              "frac_pos": 0.0
+            },
+            {
+              "lo": 0.5,
+              "hi": 0.6000000000000001,
+              "count": 2,
+              "mean_pred": 0.5449999421302995,
+              "frac_pos": 0.5
+            },
+            {
+              "lo": 0.6000000000000001,
+              "hi": 0.7000000000000001,
+              "count": 0,
+              "mean_pred": null,
+              "frac_pos": null
+            },
+            {
+              "lo": 0.7000000000000001,
+              "hi": 0.8,
+              "count": 1,
+              "mean_pred": 0.7565000115739401,
+              "frac_pos": 1.0
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.9,
+              "count": 0,
+              "mean_pred": null,
+              "frac_pos": null
+            },
+            {
+              "lo": 0.9,
+              "hi": 1.0,
+              "count": 0,
+              "mean_pred": null,
+              "frac_pos": null
+            }
+          ],
+          "ece": 0.012947481915433375,
+          "n": 200
+        }
+      },
+      "reconciled": {
+        "brier": 0.029429928421047212,
+        "calibration": {
+          "bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.1,
+              "count": 177,
+              "mean_pred": 0.014416029546870008,
+              "frac_pos": 0.01694915254237288
+            },
+            {
+              "lo": 0.1,
+              "hi": 0.2,
+              "count": 15,
+              "mean_pred": 0.13113679531891595,
+              "frac_pos": 0.06666666666666667
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.30000000000000004,
+              "count": 2,
+              "mean_pred": 0.24552499507208467,
+              "frac_pos": 0.5
+            },
+            {
+              "lo": 0.30000000000000004,
+              "hi": 0.4,
+              "count": 2,
+              "mean_pred": 0.3434086018689092,
+              "frac_pos": 0.5
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.5,
+              "count": 1,
+              "mean_pred": 0.46485601566863044,
+              "frac_pos": 0.0
+            },
+            {
+              "lo": 0.5,
+              "hi": 0.6000000000000001,
+              "count": 2,
+              "mean_pred": 0.5434084281799302,
+              "frac_pos": 0.5
+            },
+            {
+              "lo": 0.6000000000000001,
+              "hi": 0.7000000000000001,
+              "count": 0,
+              "mean_pred": null,
+              "frac_pos": null
+            },
+            {
+              "lo": 0.7000000000000001,
+              "hi": 0.8,
+              "count": 1,
+              "mean_pred": 0.7517707745096661,
+              "frac_pos": 1.0
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.9,
+              "count": 0,
+              "mean_pred": null,
+              "frac_pos": null
+            },
+            {
+              "lo": 0.9,
+              "hi": 1.0,
+              "count": 0,
+              "mean_pred": null,
+              "frac_pos": null
+            }
+          ],
+          "ece": 0.015187248018122924,
+          "n": 200
+        }
+      }
+    },
+    "frac_0.75": {
+      "fraction": 0.75,
+      "n_predictions": 200,
+      "n_events": 8,
+      "raw": {
+        "brier": 0.025479808641547076,
+        "calibration": {
+          "bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.1,
+              "count": 174,
+              "mean_pred": 0.011551758376847918,
+              "frac_pos": 0.005747126436781609
+            },
+            {
+              "lo": 0.1,
+              "hi": 0.2,
+              "count": 14,
+              "mean_pred": 0.13112511574298621,
+              "frac_pos": 0.07142857142857142
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.30000000000000004,
+              "count": 5,
+              "mean_pred": 0.23949999305562253,
+              "frac_pos": 0.4
+            },
+            {
+              "lo": 0.30000000000000004,
+              "hi": 0.4,
+              "count": 2,
+              "mean_pred": 0.3525006076318561,
+              "frac_pos": 0.5
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.5,
+              "count": 2,
+              "mean_pred": 0.4468769098106394,
+              "frac_pos": 0.5
+            },
+            {
+              "lo": 0.5,
+              "hi": 0.6000000000000001,
+              "count": 1,
+              "mean_pred": 0.512,
+              "frac_pos": 1.0
+            },
+            {
+              "lo": 0.6000000000000001,
+              "hi": 0.7000000000000001,
+              "count": 0,
+              "mean_pred": null,
+              "frac_pos": null
+            },
+            {
+              "lo": 0.7000000000000001,
+              "hi": 0.8,
+              "count": 1,
+              "mean_pred": 0.7374998611111112,
+              "frac_pos": 0.0
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.9,
+              "count": 0,
+              "mean_pred": null,
+              "frac_pos": null
+            },
+            {
+              "lo": 0.9,
+              "hi": 1.0,
+              "count": 1,
+              "mean_pred": 0.958125005787037,
+              "frac_pos": 1.0
+            }
+          ],
+          "ece": 0.021584387165671577,
+          "n": 200
+        }
+      },
+      "reconciled": {
+        "brier": 0.025443882195591027,
+        "calibration": {
+          "bins": [
+            {
+              "lo": 0.0,
+              "hi": 0.1,
+              "count": 178,
+              "mean_pred": 0.009731886516147667,
+              "frac_pos": 0.0056179775280898875
+            },
+            {
+              "lo": 0.1,
+              "hi": 0.2,
+              "count": 11,
+              "mean_pred": 0.13843531207042561,
+              "frac_pos": 0.09090909090909091
+            },
+            {
+              "lo": 0.2,
+              "hi": 0.30000000000000004,
+              "count": 4,
+              "mean_pred": 0.23974783649598183,
+              "frac_pos": 0.5
+            },
+            {
+              "lo": 0.30000000000000004,
+              "hi": 0.4,
+              "count": 2,
+              "mean_pred": 0.34639426866262585,
+              "frac_pos": 0.5
+            },
+            {
+              "lo": 0.4,
+              "hi": 0.5,
+              "count": 2,
+              "mean_pred": 0.44439484081831765,
+              "frac_pos": 0.5
+            },
+            {
+              "lo": 0.5,
+              "hi": 0.6000000000000001,
+              "count": 1,
+              "mean_pred": 0.5117866776833009,
+              "frac_pos": 1.0
+            },
+            {
+              "lo": 0.6000000000000001,
+              "hi": 0.7000000000000001,
+              "count": 0,
+              "mean_pred": null,
+              "frac_pos": null
+            },
+            {
+              "lo": 0.7000000000000001,
+              "hi": 0.8,
+              "count": 1,
+              "mean_pred": 0.7369240486750885,
+              "frac_pos": 0.0
+            },
+            {
+              "lo": 0.8,
+              "hi": 0.9,
+              "count": 0,
+              "mean_pred": null,
+              "frac_pos": null
+            },
+            {
+              "lo": 0.9,
+              "hi": 1.0,
+              "count": 1,
+              "mean_pred": 0.9556554760461208,
+              "frac_pos": 1.0
+            }
+          ],
+          "ece": 0.019919882813244097,
+          "n": 200
+        }
+      }
+    }
+  }
+}

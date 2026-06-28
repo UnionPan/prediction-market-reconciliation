@@ -1,0 +1,119 @@
+{
+  "config": {
+    "name": "live",
+    "coverage": 0.9,
+    "n_views": 1226,
+    "n_events": 31
+  },
+  "graph": {
+    "n_nodes": 2194,
+    "n_constraints": 1115,
+    "relation_types": {
+      "complement": 1097,
+      "exhaustive": 18
+    }
+  },
+  "before": {
+    "violations": {
+      "n_violations": 20,
+      "total_magnitude": 0.47749999999999915,
+      "max_violation": 0.13349999999999995,
+      "l2_magnitude": 0.17120528613334302,
+      "n_constraints": 1115
+    },
+    "arb": {
+      "arb_gap_mid": 0.47749999999999915,
+      "arb_gap_exec": 0.0,
+      "n_arb_edges": 20
+    }
+  },
+  "regimes": {
+    "independent": {
+      "viol_after": {
+        "n_violations": 20,
+        "total_magnitude": 0.47749999999999915,
+        "max_violation": 0.13349999999999995,
+        "l2_magnitude": 0.17120528613334302,
+        "n_constraints": 1115
+      },
+      "arb_after": {
+        "arb_gap_mid": 0.47749999999999915,
+        "arb_gap_exec": 0.0,
+        "n_arb_edges": 20
+      },
+      "distortion": {
+        "distortion_l2": 0.0,
+        "distortion_l1": 0.0,
+        "distortion_mean_abs": 0.0,
+        "distortion_max": 0.0
+      },
+      "n_nodes_moved": 0,
+      "n_components": 0,
+      "wall_time_s": 1.811981201171875e-05,
+      "subproblem_latency_s": {
+        "p50": null,
+        "p95": null,
+        "max": null,
+        "n": 0
+      }
+    },
+    "local": {
+      "viol_after": {
+        "n_violations": 0,
+        "total_magnitude": 2.944400279147885e-11,
+        "max_violation": 2.502442697505103e-13,
+        "l2_magnitude": 1.7857718859800403e-12,
+        "n_constraints": 1115
+      },
+      "arb_after": {
+        "arb_gap_mid": 2.944400279147885e-11,
+        "arb_gap_exec": 0.0,
+        "n_arb_edges": 0
+      },
+      "distortion": {
+        "distortion_l2": 0.07024535812979381,
+        "distortion_l1": 1.0281328757413724,
+        "distortion_mean_abs": 0.0004686111557617923,
+        "distortion_max": 0.022718291538059043
+      },
+      "n_nodes_moved": 1428,
+      "n_components": 443,
+      "wall_time_s": 0.6433629989624023,
+      "subproblem_latency_s": {
+        "p50": 0.0011649579973891377,
+        "p95": 0.0012905583891551942,
+        "max": 0.007825791952200234,
+        "n": 443
+      }
+    },
+    "global": {
+      "viol_after": {
+        "n_violations": 0,
+        "total_magnitude": 2.952305067083216e-11,
+        "max_violation": 6.035172361862351e-13,
+        "l2_magnitude": 3.49533212633854e-12,
+        "n_constraints": 1115
+      },
+      "arb_after": {
+        "arb_gap_mid": 2.952305067083216e-11,
+        "arb_gap_exec": 0.0,
+        "n_arb_edges": 0
+      },
+      "distortion": {
+        "distortion_l2": 0.07014827429031543,
+        "distortion_l1": 0.9496079984771173,
+        "distortion_mean_abs": 0.0004328204186313206,
+        "distortion_max": 0.02271828980452384
+      },
+      "n_nodes_moved": 1428,
+      "n_components": 1,
+      "wall_time_s": 0.02017998695373535,
+      "subproblem_latency_s": {
+        "p50": 0.01731808396289125,
+        "p95": 0.01731808396289125,
+        "max": 0.01731808396289125,
+        "n": 1
+      }
+    }
+  }
+}

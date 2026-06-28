@@ -1,0 +1,48 @@
+{
+  "venue": "kalshi",
+  "config": {
+    "n_views": 0,
+    "n_events": 0,
+    "n_me_events": 0
+  },
+  "graph": {
+    "n_nodes": 0,
+    "n_constraints": 0,
+    "relation_types": {}
+  },
+  "before": {
+    "violations": {
+      "n_violations": 0,
+      "total_magnitude": 0.0,
+      "max_violation": 0.0,
+      "l2_magnitude": 0.0,
+      "n_constraints": 0
+    },
+    "arb": {
+      "arb_gap_mid": 0.0,
+      "arb_gap_exec": 0.0,
+      "n_arb_edges": 0
+    }
+  },
+  "after_global": {
+    "violations": {
+      "n_violations": 0,
+      "total_magnitude": 0.0,
+      "max_violation": 0.0,
+      "l2_magnitude": 0.0,
+      "n_constraints": 0
+    },
+    "arb": {
+      "arb_gap_mid": 0.0,
+      "arb_gap_exec": 0.0,
+      "n_arb_edges": 0
+    },
+    "distortion": {
+      "distortion_l2": 0.0,
+      "distortion_l1": 0.0,
+      "distortion_mean_abs": 0.0,
+      "distortion_max": 0.0
+    },
+    "solve_time_s": 0.0
+  }
+}

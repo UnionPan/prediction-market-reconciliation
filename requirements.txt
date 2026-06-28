@@ -1,0 +1,28 @@
+# Core
+numpy>=1.24
+pandas>=2.0
+requests>=2.31
+pyyaml>=6.0
+tqdm>=4.66
+
+# Storage
+pyarrow>=14.0          # parquet caching
+
+# Modeling (data pipeline -> contrastive training)
+torch>=2.1
+transformers>=4.40     # text encoder / tokenizer (semantic modality)
+
+# Reconciliation layer (marketclip/reconcile)
+scipy>=1.11            # LP feasibility (linprog/HiGHS)
+cvxpy>=1.5             # weighted quote projection (QP/LP)
+highspy>=1.7           # HiGHS solver backend for cvxpy/scipy
+scikit-learn>=1.4      # embeddings utils / metrics
+networkx>=3.2          # relation graph + connected neighborhoods
+matplotlib>=3.8        # experiment plots
+
+# Optional heavy deps for the semantic relation stage (kept lazy):
+#   sentence-transformers>=2.6   # embedding model for candidate pairs
+#   faiss-cpu>=1.7               # nearest-neighbour retrieval
+
+# Dev
+pytest>=7.4

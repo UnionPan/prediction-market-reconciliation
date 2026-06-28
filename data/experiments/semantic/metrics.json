@@ -1,0 +1,83 @@
+{
+  "config": {
+    "name": "semantic",
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "top_k": 10,
+    "min_sim": 0.45,
+    "n_markets": 1226,
+    "embed_time_s": 5.814112901687622
+  },
+  "validation_set": {
+    "n_pairs": 9058,
+    "n_mutual_exclusion_pos": 5491,
+    "n_negative": 3567
+  },
+  "mutual_exclusion": {
+    "precision": 0.7269641948073986,
+    "recall": 0.7801857585139319,
+    "f1": 0.7526352775825721,
+    "tp": 4284,
+    "fp": 1609,
+    "fn": 1207,
+    "tn": 1958,
+    "n_pairs": 9058,
+    "min_confidence": 0.0
+  },
+  "threshold_sweep": [
+    {
+      "precision": 0.7269641948073986,
+      "recall": 0.7801857585139319,
+      "f1": 0.7526352775825721,
+      "tp": 4284,
+      "fp": 1609,
+      "fn": 1207,
+      "tn": 1958,
+      "n_pairs": 9058,
+      "min_confidence": 0.0
+    },
+    {
+      "precision": 0.7269641948073986,
+      "recall": 0.7801857585139319,
+      "f1": 0.7526352775825721,
+      "tp": 4284,
+      "fp": 1609,
+      "fn": 1207,
+      "tn": 1958,
+      "n_pairs": 9058,
+      "min_confidence": 0.3
+    },
+    {
+      "precision": 0.7269641948073986,
+      "recall": 0.7801857585139319,
+      "f1": 0.7526352775825721,
+      "tp": 4284,
+      "fp": 1609,
+      "fn": 1207,
+      "tn": 1958,
+      "n_pairs": 9058,
+      "min_confidence": 0.5
+    },
+    {
+      "precision": 0.7829214888958399,
+      "recall": 0.45583682389364416,
+      "f1": 0.5761970534069982,
+      "tp": 2503,
+      "fp": 694,
+      "fn": 2988,
+      "tn": 2873,
+      "n_pairs": 9058,
+      "min_confidence": 0.7
+    },
+    {
+      "precision": 0.6090225563909775,
+      "recall": 0.029502822800947005,
+      "f1": 0.0562793121417405,
+      "tp": 162,
+      "fp": 104,
+      "fn": 5329,
+      "tn": 3463,
+      "n_pairs": 9058,
+      "min_confidence": 0.9
+    }
+  ]
+}
